@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-obsidian: #0B0B0D;
+  --color-charcoal: #141418;
+  --color-gold: #D4AF37;
+  --color-gold-deep: #9A7B1C;
+  --color-ivory: #F8F7F4;
+  --color-warm-gray: #A1A1AA;
+  --color-daylight: #F7F4EE;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle Ken Burns motion for active hero slides */
+@keyframes kenBurnsZoom {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.08) translate3d(-0.8%, -0.5%, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsZoom 14s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .animate-ken-burns {
+    animation: none !important;
+  }
+
+  html {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle hairline gold borders consistent across themes */
+.hairline-gold {
+  border-color: rgba(154, 123, 28, 0.24);
+}
+
+.dark .hairline-gold {
+  border-color: rgba(212, 175, 55, 0.22);
+}
+
+/* Prevent image dragging and callout menus on protected photographs */
+.protected-media {
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  user-select: none;
+}

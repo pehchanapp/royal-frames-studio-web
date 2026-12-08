@@ -1,0 +1,6 @@
+{
+  "name": "Royal Candid — Luxury Wedding & Editorial Photography Studio",
+  "description": "Royal Candid is Jaipur's premier candid wedding, pre-wedding, newborn, portrait, and commercial photography studio led by Chandrabhan Saini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
