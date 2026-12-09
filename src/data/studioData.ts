@@ -4,6 +4,13 @@
  * Source: Google Business Profile (https://share.google/81ZG57XCZG7vI3c9w, kgmid=/g/11hzxf2c88)
  */
 
+import royalWeddingImg from '../assets/images/hero_royal_wedding_1796741720699.jpg';
+import preWeddingJaipurImg from '../assets/images/hero_prewedding_jaipur_1796741720068.jpg';
+import studioBtsImg from '../assets/images/hero_studio_bts_1796741723083.jpg';
+import newbornPortraitImg from '../assets/images/gallery_newborn_portrait_1796741720490.jpg';
+import fashionPortraitImg from '../assets/images/gallery_fashion_portrait_1796741730454.jpg';
+import commercialProductImg from '../assets/images/gallery_commercial_product_1796741724607.jpg';
+
 export type PortfolioCategory =
   | 'All Work'
   | 'Weddings'
@@ -61,12 +68,12 @@ export interface StudioReview {
 }
 
 export const STUDIO_IMAGES = {
-  royalWedding: '/src/assets/images/hero_royal_wedding_1796741720699.jpg',
-  preWeddingJaipur: '/src/assets/images/hero_prewedding_jaipur_1796741720068.jpg',
-  studioBts: '/src/assets/images/hero_studio_bts_1796741723083.jpg',
-  newbornPortrait: '/src/assets/images/gallery_newborn_portrait_1796741720490.jpg',
-  fashionPortrait: '/src/assets/images/gallery_fashion_portrait_1796741730454.jpg',
-  commercialProduct: '/src/assets/images/gallery_commercial_product_1796741724607.jpg',
+  royalWedding: royalWeddingImg,
+  preWeddingJaipur: preWeddingJaipurImg,
+  studioBts: studioBtsImg,
+  newbornPortrait: newbornPortraitImg,
+  fashionPortrait: fashionPortraitImg,
+  commercialProduct: commercialProductImg,
 } as const;
 
 export const STUDIO_PROFILE = {

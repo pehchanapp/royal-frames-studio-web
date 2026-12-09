@@ -133,7 +133,7 @@ export const PortfolioGallery: React.FC<PortfolioGalleryProps> = ({
                 value={rawQuery}
                 onChange={(e) => setRawQuery(e.target.value)}
                 maxLength={60}
-                placeholder="Search Jaipur, monochrome, silk..."
+                placeholder="Filter portfolio by keyword or location"
                 className="w-full pl-10 pr-4 py-2.5 text-sm rounded-sm bg-[#FFFFFF] dark:bg-[#141418] text-[#18181B] dark:text-[#F8F7F4] placeholder:text-[#71717A] dark:placeholder:text-[#A1A1AA] border hairline-gold focus:outline-none focus:ring-2 focus:ring-[#D4AF37]"
               />
             </div>

@@ -146,7 +146,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
           <p>
             © {year} {STUDIO_PROFILE.name}, Jaipur. All photographic works protected.
           </p>
-          <div className="flex items-center gap-5">
+          <div className="flex flex-wrap items-center justify-center gap-5">
             <button
               type="button"
               onClick={() => onOpenLegal('privacy')}
@@ -161,6 +161,10 @@ export const Footer: React.FC<FooterProps> = ({ onOpenLegal }) => {
             >
               Terms &amp; Conditions
             </button>
+            <span aria-hidden="true" className="opacity-40">·</span>
+            <span className="text-[#71717A] dark:text-[#A1A1AA]">
+              Crafted by Pehchan
+            </span>
           </div>
         </div>
       </div>

@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { Menu, MessageCircle, Moon, Sun, X } from 'lucide-react';
+import { Menu, Moon, Sun, X } from 'lucide-react';
 import { STUDIO_PROFILE } from '../data/studioData';
 import { buildWhatsAppBookingUrl } from '../utils/security';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 interface NavbarProps {
   isDark: boolean;
@@ -108,7 +109,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                 : 'border-white/25 text-[#F8F7F4] hover:border-[#D4AF37] hover:text-[#D4AF37]'
             }`}
           >
-            <MessageCircle className="w-4 h-4" aria-hidden="true" />
+            <WhatsAppIcon className="w-5 h-5" />
           </a>
 
           <button

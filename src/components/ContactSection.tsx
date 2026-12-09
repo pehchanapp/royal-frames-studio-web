@@ -117,7 +117,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
 
             <div className="pt-2">
               <a
-                href={STUDIO_PROFILE.googleProfileUrl}
+                href="https://www.google.com/maps/search/?api=1&query=Royal+Candid+1st+Floor+Plot+No+9+Path+No+7+Near+Janta+Clinic+Murlipura+Jaipur+302039"
                 target="_blank"
                 rel="noopener noreferrer nofollow"
                 className="inline-flex items-center gap-2 text-sm font-semibold text-[#9A7B1C] dark:text-[#D4AF37] hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] rounded-sm"

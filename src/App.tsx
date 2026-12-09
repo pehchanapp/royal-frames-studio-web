@@ -27,11 +27,16 @@ export default function App() {
     document.documentElement.classList.toggle('dark', isDark);
   }, [isDark]);
 
-  const handleOpenBooking = (category?: string) => {
+  const handleScrollToContact = (category?: string) => {
     if (category) {
       setPresetCategory(category);
     }
-    setBookingModalOpen(true);
+    const contactEl = document.getElementById('contact');
+    if (contactEl) {
+      contactEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else {
+      setBookingModalOpen(true);
+    }
   };
 
   return (
@@ -39,15 +44,15 @@ export default function App() {
       <Navbar
         isDark={isDark}
         onToggleTheme={() => setIsDark((prev) => !prev)}
-        onOpenBooking={handleOpenBooking}
+        onOpenBooking={handleScrollToContact}
       />
 
       <main className="flex-1">
-        <HeroSlider onOpenBooking={handleOpenBooking} />
+        <HeroSlider onOpenBooking={handleScrollToContact} />
         <ImpactCounters />
-        <PortfolioGallery onBookSimilar={handleOpenBooking} />
-        <ServicesShowcase onRequestPricing={handleOpenBooking} />
-        <AboutStudio onOpenBooking={handleOpenBooking} />
+        <PortfolioGallery onBookSimilar={handleScrollToContact} />
+        <ServicesShowcase onRequestPricing={handleScrollToContact} />
+        <AboutStudio onOpenBooking={handleScrollToContact} />
         <ReviewsCarousel />
         <ContactSection
           presetCategory={presetCategory}

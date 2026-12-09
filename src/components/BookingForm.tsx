@@ -3,7 +3,6 @@ import {
   AlertCircle,
   CheckCircle2,
   Clock,
-  MessageCircle,
   RotateCcw,
   Send,
 } from 'lucide-react';
@@ -16,6 +15,7 @@ import {
   validateAndSanitizeBooking,
   type SanitizedBooking,
 } from '../utils/security';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 interface BookingFormProps {
   presetCategory?: string;
@@ -206,7 +206,7 @@ export const BookingForm: React.FC<BookingFormProps> = ({
             rel="noopener noreferrer nofollow"
             className="inline-flex items-center gap-2 px-5 py-3 text-sm font-semibold rounded-sm bg-[#D4AF37] text-[#0B0B0D] hover:bg-[#E1BE4C] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
           >
-            <MessageCircle className="w-4 h-4" aria-hidden="true" />
+            <WhatsAppIcon className="w-5 h-5 shrink-0" />
             <span>Send Inquiry via WhatsApp</span>
           </a>
 
