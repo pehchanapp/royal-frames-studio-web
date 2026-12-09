@@ -31,7 +31,7 @@ jobs:
         with:
           node-version: "22"
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
       - name: Build Vite static bundle
         run: npm run build && touch dist/.nojekyll
       - name: Setup Pages
